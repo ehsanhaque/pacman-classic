@@ -1,5 +1,7 @@
 # Classic Maze Arcade — 2D Top-Down Game
 
+![Classic Maze Arcade — 2D](social-preview.png)
+
 A single-file, browser-based **2D top-down maze arcade game** in the classic style:
 eat all the dots, dodge four ghosts with distinct personalities, grab power pellets
 to turn the tables, and clear the board.
